@@ -1,0 +1,24 @@
+{
+  "schema": {
+    "id": {
+      "type": "INT",
+      "primary": true,
+      "unique": false
+    },
+    "name": {
+      "type": "TEXT",
+      "primary": false,
+      "unique": false
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "name": "Alice"
+    },
+    {
+      "id": 2,
+      "name": "Bob"
+    }
+  ]
+}

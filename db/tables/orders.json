@@ -1,0 +1,26 @@
+{
+  "schema": {
+    "id": {
+      "type": "INT",
+      "primary": true,
+      "unique": false
+    },
+    "user_id": {
+      "type": "INT",
+      "primary": false,
+      "unique": false
+    },
+    "product": {
+      "type": "TEXT",
+      "primary": false,
+      "unique": false
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "product": "Phone"
+    }
+  ]
+}
